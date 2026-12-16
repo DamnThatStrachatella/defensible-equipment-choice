@@ -1,0 +1,203 @@
+{
+  "params": {
+    "fuel_price": 75,
+    "insurance_rate": 0.01,
+    "credit_rate": 0.18,
+    "lease_rate": 0.14,
+    "downtime_rate_per_ha": 400,
+    "down_payment_pct": 0.20
+  },
+  "regions": {
+    "Краснодарский край": {
+      "John Deere": {"dealers": 4, "km": 35, "parts": 0.90, "lead": 5, "price": 1.00, "resp": 1},
+      "Case IH": {"dealers": 2, "km": 90, "parts": 0.80, "lead": 10, "price": 1.05, "resp": 2},
+      "New Holland": {"dealers": 3, "km": 50, "parts": 0.85, "lead": 7, "price": 1.00, "resp": 2},
+      "Fendt": {"dealers": 2, "km": 110, "parts": 0.70, "lead": 14, "price": 1.15, "resp": 3},
+      "Claas": {"dealers": 2, "km": 120, "parts": 0.65, "lead": 16, "price": 1.15, "resp": 3},
+      "Massey Ferguson": {"dealers": 3, "km": 60, "parts": 0.80, "lead": 8, "price": 1.00, "resp": 2},
+      "Deutz-Fahr": {"dealers": 1, "km": 180, "parts": 0.55, "lead": 21, "price": 1.10, "resp": 4},
+      "Valtra": {"dealers": 1, "km": 200, "parts": 0.50, "lead": 24, "price": 1.20, "resp": 5},
+      "Kubota": {"dealers": 2, "km": 80, "parts": 0.75, "lead": 10, "price": 1.05, "resp": 2},
+      "Belarus (МТЗ)": {"dealers": 6, "km": 20, "parts": 0.95, "lead": 3, "price": 0.80, "resp": 1},
+      "Кировец": {"dealers": 2, "km": 150, "parts": 0.60, "lead": 18, "price": 0.85, "resp": 3},
+      "Rostselmash": {"dealers": 3, "km": 60, "parts": 0.80, "lead": 8, "price": 0.85, "resp": 2},
+      "Husqvarna": {"dealers": 5, "km": 25, "parts": 0.90, "lead": 4, "price": 0.90, "resp": 1},
+      "Cub Cadet": {"dealers": 3, "km": 45, "parts": 0.85, "lead": 6, "price": 0.95, "resp": 2},
+      "Stiga": {"dealers": 2, "km": 70, "parts": 0.70, "lead": 10, "price": 0.95, "resp": 2},
+      "Honda": {"dealers": 4, "km": 30, "parts": 0.88, "lead": 5, "price": 1.00, "resp": 1},
+      "Patriot": {"dealers": 6, "km": 20, "parts": 0.92, "lead": 3, "price": 0.80, "resp": 1}
+    },
+    "Московская область": {
+      "John Deere": {"dealers": 6, "km": 40, "parts": 0.92, "lead": 4, "price": 0.98, "resp": 1},
+      "Case IH": {"dealers": 3, "km": 70, "parts": 0.85, "lead": 8, "price": 1.02, "resp": 2},
+      "New Holland": {"dealers": 4, "km": 50, "parts": 0.88, "lead": 6, "price": 1.00, "resp": 1},
+      "Fendt": {"dealers": 3, "km": 80, "parts": 0.78, "lead": 10, "price": 1.10, "resp": 2},
+      "Claas": {"dealers": 3, "km": 90, "parts": 0.75, "lead": 12, "price": 1.10, "resp": 2},
+      "Massey Ferguson": {"dealers": 3, "km": 70, "parts": 0.82, "lead": 8, "price": 1.00, "resp": 2},
+      "Deutz-Fahr": {"dealers": 2, "km": 120, "parts": 0.65, "lead": 15, "price": 1.08, "resp": 3},
+      "Valtra": {"dealers": 2, "km": 150, "parts": 0.60, "lead": 18, "price": 1.15, "resp": 3},
+      "Kubota": {"dealers": 3, "km": 60, "parts": 0.80, "lead": 8, "price": 1.02, "resp": 2},
+      "Belarus (МТЗ)": {"dealers": 5, "km": 25, "parts": 0.93, "lead": 4, "price": 0.82, "resp": 1},
+      "Кировец": {"dealers": 2, "km": 130, "parts": 0.55, "lead": 20, "price": 0.85, "resp": 3},
+      "Rostselmash": {"dealers": 2, "km": 90, "parts": 0.70, "lead": 12, "price": 0.90, "resp": 2},
+      "Husqvarna": {"dealers": 6, "km": 20, "parts": 0.92, "lead": 3, "price": 0.90, "resp": 1},
+      "Cub Cadet": {"dealers": 3, "km": 40, "parts": 0.85, "lead": 5, "price": 0.95, "resp": 1},
+      "Stiga": {"dealers": 3, "km": 50, "parts": 0.78, "lead": 8, "price": 0.95, "resp": 2},
+      "Honda": {"dealers": 5, "km": 25, "parts": 0.90, "lead": 4, "price": 1.00, "resp": 1},
+      "Patriot": {"dealers": 5, "km": 20, "parts": 0.90, "lead": 4, "price": 0.82, "resp": 1}
+    },
+    "Свердловская область": {
+      "John Deere": {"dealers": 2, "km": 120, "parts": 0.68, "lead": 14, "price": 1.12, "resp": 3},
+      "Case IH": {"dealers": 1, "km": 200, "parts": 0.55, "lead": 21, "price": 1.15, "resp": 4},
+      "New Holland": {"dealers": 1, "km": 180, "parts": 0.58, "lead": 18, "price": 1.10, "resp": 4},
+      "Fendt": {"dealers": 1, "km": 260, "parts": 0.45, "lead": 28, "price": 1.25, "resp": 6},
+      "Claas": {"dealers": 1, "km": 240, "parts": 0.45, "lead": 26, "price": 1.22, "resp": 6},
+      "Massey Ferguson": {"dealers": 1, "km": 160, "parts": 0.60, "lead": 16, "price": 1.08, "resp": 3},
+      "Deutz-Fahr": {"dealers": 1, "km": 280, "parts": 0.40, "lead": 30, "price": 1.18, "resp": 6},
+      "Valtra": {"dealers": 1, "km": 300, "parts": 0.38, "lead": 32, "price": 1.22, "resp": 6},
+      "Kubota": {"dealers": 1, "km": 150, "parts": 0.62, "lead": 16, "price": 1.10, "resp": 3},
+      "Belarus (МТЗ)": {"dealers": 4, "km": 30, "parts": 0.90, "lead": 5, "price": 0.85, "resp": 1},
+      "Кировец": {"dealers": 3, "km": 90, "parts": 0.66, "lead": 14, "price": 0.88, "resp": 2},
+      "Rostselmash": {"dealers": 2, "km": 110, "parts": 0.65, "lead": 14, "price": 0.90, "resp": 3},
+      "Husqvarna": {"dealers": 3, "km": 40, "parts": 0.82, "lead": 6, "price": 0.92, "resp": 1},
+      "Cub Cadet": {"dealers": 2, "km": 70, "parts": 0.75, "lead": 9, "price": 0.98, "resp": 2},
+      "Stiga": {"dealers": 1, "km": 120, "parts": 0.60, "lead": 14, "price": 1.00, "resp": 3},
+      "Honda": {"dealers": 3, "km": 35, "parts": 0.85, "lead": 6, "price": 1.02, "resp": 1},
+      "Patriot": {"dealers": 4, "km": 25, "parts": 0.88, "lead": 5, "price": 0.84, "resp": 1}
+    }
+  },
+  "profiles": {
+    "tractor": {
+      "title": "трактор",
+      "capacity_ha_per_hp": 3.0,
+      "base_power": [[20, 45], [50, 70], [100, 110], [300, 160], [600, 220], [100000, 300]],
+      "goals": {
+        "пахота": {"power": 1.15, "per_ha": 1.20, "hours": 2.0, "implement": "плуг"},
+        "посев": {"power": 1.00, "per_ha": 0.60, "hours": 1.0, "implement": "сеялка"},
+        "уборка": {"power": 1.10, "per_ha": 1.00, "hours": 1.5, "implement": "жатка"},
+        "перевозки": {"power": 1.05, "per_ha": 0.40, "hours": 1.0, "implement": "прицеп"},
+        "погрузчик": {"power": 1.05, "per_ha": 0.50, "hours": 0.8, "implement": "фронтальный погрузчик"},
+        "кормозаготовка": {"power": 1.08, "per_ha": 0.70, "hours": 1.6, "implement": "косилка"}
+      },
+      "weights": {"Задачи": 0.22, "Оплата": 0.16, "Риск простоя": 0.14, "Сервис": 0.09,
+                  "Надёжность": 0.11, "Владение": 0.11, "Вторичка": 0.06,
+                  "Ремонтопригодность": 0.06, "Совместимость": 0.05},
+      "repairability": {"Belarus (МТЗ)": 0.95, "Кировец": 0.85, "Kubota": 0.60,
+                        "Massey Ferguson": 0.60, "Deutz-Fahr": 0.50, "Valtra": 0.50,
+                        "Case IH": 0.55, "New Holland": 0.55, "John Deere": 0.50,
+                        "Claas": 0.45, "Fendt": 0.40},
+      "machines": [
+        {"id": "mtz82", "model": "MTZ Belarus 82.1", "brand": "Belarus (МТЗ)", "power_hp": 80, "price_new": 1900000, "fuel_l_ha": 6.0, "service_year": 90000, "reliability": 0.66, "dep_rate": 0.10, "category": "Компактный"},
+        {"id": "mtz1221", "model": "MTZ Belarus 1221.2", "brand": "Belarus (МТЗ)", "power_hp": 130, "price_new": 3300000, "fuel_l_ha": 7.5, "service_year": 120000, "reliability": 0.66, "dep_rate": 0.10, "category": "Универсальный"},
+        {"id": "k744", "model": "Кировец К-744Р1", "brand": "Кировец", "power_hp": 300, "price_new": 8500000, "fuel_l_ha": 13.0, "service_year": 260000, "reliability": 0.62, "dep_rate": 0.12, "category": "Мощный"},
+        {"id": "jd6120", "model": "John Deere 6120M", "brand": "John Deere", "power_hp": 120, "price_new": 6500000, "fuel_l_ha": 6.5, "service_year": 180000, "reliability": 0.86, "dep_rate": 0.08, "category": "Универсальный"},
+        {"id": "jd6r250", "model": "John Deere 6R 250", "brand": "John Deere", "power_hp": 250, "price_new": 15500000, "fuel_l_ha": 11.0, "service_year": 340000, "reliability": 0.86, "dep_rate": 0.09, "category": "Мощный"},
+        {"id": "jd8r410", "model": "John Deere 8R 410", "brand": "John Deere", "power_hp": 410, "price_new": 39000000, "fuel_l_ha": 16.0, "service_year": 520000, "reliability": 0.86, "dep_rate": 0.10, "category": "Сверхмощный"},
+        {"id": "puma240", "model": "Case IH Puma 240", "brand": "Case IH", "power_hp": 240, "price_new": 14800000, "fuel_l_ha": 11.0, "service_year": 330000, "reliability": 0.82, "dep_rate": 0.10, "category": "Мощный"},
+        {"id": "t7315", "model": "New Holland T7.315", "brand": "New Holland", "power_hp": 315, "price_new": 22000000, "fuel_l_ha": 13.5, "service_year": 420000, "reliability": 0.80, "dep_rate": 0.10, "category": "Сверхмощный"},
+        {"id": "t6180", "model": "New Holland T6.180", "brand": "New Holland", "power_hp": 180, "price_new": 11500000, "fuel_l_ha": 9.5, "service_year": 290000, "reliability": 0.80, "dep_rate": 0.09, "category": "Средне-мощный"},
+        {"id": "f724", "model": "Fendt 724 Vario", "brand": "Fendt", "power_hp": 240, "price_new": 21000000, "fuel_l_ha": 10.5, "service_year": 360000, "reliability": 0.85, "dep_rate": 0.07, "category": "Мощный"},
+        {"id": "arion660", "model": "Claas Arion 660", "brand": "Claas", "power_hp": 185, "price_new": 18500000, "fuel_l_ha": 10.0, "service_year": 330000, "reliability": 0.83, "dep_rate": 0.08, "category": "Мощный"},
+        {"id": "mf5711", "model": "Massey Ferguson 5711", "brand": "Massey Ferguson", "power_hp": 110, "price_new": 6200000, "fuel_l_ha": 6.5, "service_year": 180000, "reliability": 0.80, "dep_rate": 0.09, "category": "Универсальный"},
+        {"id": "dfagro", "model": "Deutz-Fahr Agrotron 180.7", "brand": "Deutz-Fahr", "power_hp": 180, "price_new": 10500000, "fuel_l_ha": 9.0, "service_year": 280000, "reliability": 0.78, "dep_rate": 0.10, "category": "Средне-мощный"},
+        {"id": "t254", "model": "Valtra T254", "brand": "Valtra", "power_hp": 254, "price_new": 19000000, "fuel_l_ha": 11.0, "service_year": 340000, "reliability": 0.81, "dep_rate": 0.09, "category": "Мощный"},
+        {"id": "m135", "model": "Kubota M135GX", "brand": "Kubota", "power_hp": 135, "price_new": 7800000, "fuel_l_ha": 6.0, "service_year": 150000, "reliability": 0.84, "dep_rate": 0.08, "category": "Универсальный"},
+        {"id": "m7172", "model": "Kubota M7-172", "brand": "Kubota", "power_hp": 172, "price_new": 12500000, "fuel_l_ha": 8.0, "service_year": 220000, "reliability": 0.84, "dep_rate": 0.08, "category": "Средне-мощный"}
+      ]
+    },
+    "combine": {
+      "title": "комбайн",
+      "capacity_ha_per_hp": 4.5,
+      "base_power": [[100, 150], [300, 300], [600, 450], [100000, 600]],
+      "goals": {
+        "уборка": {"power": 1.00, "per_ha": 0.45, "hours": 1.0, "implement": "жатка"},
+        "кукуруза": {"power": 1.05, "per_ha": 0.50, "hours": 1.1, "implement": "кукурузная жатка"},
+        "рапс": {"power": 1.02, "per_ha": 0.48, "hours": 1.05, "implement": "рапсовая жатка"}
+      },
+      "weights": {"Задачи": 0.22, "Оплата": 0.16, "Риск простоя": 0.16, "Сервис": 0.10,
+                  "Надёжность": 0.10, "Владение": 0.12, "Вторичка": 0.06,
+                  "Ремонтопригодность": 0.04, "Совместимость": 0.04},
+      "repairability": {"Rostselmash": 0.80, "John Deere": 0.50, "Claas": 0.45,
+                        "New Holland": 0.55, "Case IH": 0.55},
+      "machines": [
+        {"id": "rsm161", "model": "Rostselmash RSM 161", "brand": "Rostselmash", "power_hp": 360, "price_new": 18000000, "fuel_l_ha": 12.0, "service_year": 320000, "reliability": 0.70, "dep_rate": 0.11, "category": "Зерноуборочный"},
+        {"id": "lex8700", "model": "Claas Lexion 8700", "brand": "Claas", "power_hp": 585, "price_new": 45000000, "fuel_l_ha": 16.0, "service_year": 700000, "reliability": 0.84, "dep_rate": 0.09, "category": "Зерноуборочный"},
+        {"id": "s790", "model": "John Deere S790", "brand": "John Deere", "power_hp": 550, "price_new": 42000000, "fuel_l_ha": 15.0, "service_year": 650000, "reliability": 0.85, "dep_rate": 0.09, "category": "Зерноуборочный"},
+        {"id": "cr1090", "model": "New Holland CR10.90", "brand": "New Holland", "power_hp": 650, "price_new": 48000000, "fuel_l_ha": 16.5, "service_year": 720000, "reliability": 0.82, "dep_rate": 0.10, "category": "Зерноуборочный"},
+        {"id": "axial8250", "model": "Case IH Axial-Flow 8250", "brand": "Case IH", "power_hp": 480, "price_new": 44000000, "fuel_l_ha": 15.5, "service_year": 680000, "reliability": 0.82, "dep_rate": 0.10, "category": "Зерноуборочный"}
+      ]
+    },
+    "mower": {
+      "title": "газонокосилка",
+      "capacity_ha_per_hp": 8.0,
+      "base_power": [[1, 18], [5, 22], [20, 26], [100000, 30]],
+      "goals": {
+        "стрижка": {"power": 1.00, "per_ha": 1.00, "hours": 0.6, "implement": "дека стрижки"},
+        "мульчирование": {"power": 1.02, "per_ha": 1.05, "hours": 0.7, "implement": "дека мульчирования"},
+        "сбор": {"power": 1.03, "per_ha": 1.10, "hours": 0.9, "implement": "травосборник"}
+      },
+      "weights": {"Задачи": 0.24, "Оплата": 0.22, "Риск простоя": 0.14, "Сервис": 0.10,
+                  "Надёжность": 0.14, "Владение": 0.08, "Вторичка": 0.04,
+                  "Ремонтопригодность": 0.02, "Совместимость": 0.02},
+      "repairability": {"Husqvarna": 0.70, "Cub Cadet": 0.65, "Stiga": 0.60,
+                        "Honda": 0.75, "Patriot": 0.80},
+      "machines": [
+        {"id": "patriot42", "model": "Patriot Garden 42", "brand": "Patriot", "power_hp": 20, "price_new": 210000, "fuel_l_ha": 2.0, "service_year": 12000, "reliability": 0.70, "dep_rate": 0.12, "category": "Райдер"},
+        {"id": "husq_r214", "model": "Husqvarna R 214T", "brand": "Husqvarna", "power_hp": 21, "price_new": 420000, "fuel_l_ha": 1.8, "service_year": 15000, "reliability": 0.82, "dep_rate": 0.10, "category": "Райдер"},
+        {"id": "cub_xt1", "model": "Cub Cadet XT1", "brand": "Cub Cadet", "power_hp": 24, "price_new": 460000, "fuel_l_ha": 2.2, "service_year": 16000, "reliability": 0.78, "dep_rate": 0.11, "category": "Райдер"},
+        {"id": "stiga_estate", "model": "Stiga Estate 598", "brand": "Stiga", "power_hp": 22, "price_new": 400000, "fuel_l_ha": 2.0, "service_year": 15000, "reliability": 0.74, "dep_rate": 0.11, "category": "Райдер"}
+      ]
+    },
+    "snowblower": {
+      "title": "снегоуборщик",
+      "capacity_ha_per_hp": 6.0,
+      "base_power": [[0.5, 7], [2, 9], [5, 13], [20, 20], [100000, 30]],
+      "goals": {
+        "уборка_снега": {"power": 1.00, "per_ha": 1.00, "hours": 0.4, "implement": "шнек"},
+        "расчистка_дорог": {"power": 1.10, "per_ha": 1.20, "hours": 0.5, "implement": "шнек+отвал"}
+      },
+      "weights": {"Задачи": 0.22, "Оплата": 0.20, "Риск простоя": 0.16, "Сервис": 0.10,
+                  "Надёжность": 0.14, "Владение": 0.08, "Вторичка": 0.04,
+                  "Ремонтопригодность": 0.04, "Совместимость": 0.02},
+      "repairability": {"Honda": 0.75, "Cub Cadet": 0.65, "Husqvarna": 0.70, "Patriot": 0.80},
+      "machines": [
+        {"id": "patriot_701", "model": "Patriot Snow 701", "brand": "Patriot", "power_hp": 7, "price_new": 70000, "fuel_l_ha": 3.0, "service_year": 8000, "reliability": 0.68, "dep_rate": 0.12, "category": "Шнековый"},
+        {"id": "husq_st224", "model": "Husqvarna ST 224", "brand": "Husqvarna", "power_hp": 6, "price_new": 130000, "fuel_l_ha": 3.2, "service_year": 10000, "reliability": 0.78, "dep_rate": 0.11, "category": "Шнековый"},
+        {"id": "cub_2x", "model": "Cub Cadet 2X 26", "brand": "Cub Cadet", "power_hp": 11, "price_new": 150000, "fuel_l_ha": 3.4, "service_year": 11000, "reliability": 0.76, "dep_rate": 0.11, "category": "Шнековый"},
+        {"id": "honda_hs", "model": "Honda HS720", "brand": "Honda", "power_hp": 5, "price_new": 120000, "fuel_l_ha": 3.0, "service_year": 9000, "reliability": 0.84, "dep_rate": 0.09, "category": "Шнековый"}
+      ]
+    }
+  },
+  "cases": [
+    {"id": "small_cash", "request": {"budget_rub": 3000000, "area_ha": 40, "goals": ["посев", "перевозки"], "region": "Московская область", "city": "Коломна"}, "expect": {"feasible": true, "top_power_max": 140}},
+    {"id": "overbudget_big", "request": {"budget_rub": 1000000, "area_ha": 500, "goals": ["пахота"], "region": "Свердловская область", "city": "Екатеринбург"}, "expect": {"feasible": false}},
+    {"id": "big_lease_income", "request": {"budget_rub": 25000000, "monthly_budget_rub": 2000000, "area_ha": 800, "goals": ["пахота", "уборка", "посев"], "region": "Краснодарский край", "city": "Краснодар", "finance": "lease"}, "expect": {"feasible": true, "top_power_min": 250}},
+    {"id": "power_fit_big", "request": {"budget_rub": 30000000, "area_ha": 800, "goals": ["пахота", "уборка"], "region": "Краснодарский край", "city": "Краснодар"}, "expect": {"feasible": true, "top_power_min": 200, "top_meets_need": true}},
+    {"id": "tiny_rich", "request": {"budget_rub": 60000000, "area_ha": 5, "goals": ["посев"], "region": "Краснодарский край", "city": "Краснодар"}, "expect": {"feasible": true, "top_power_max": 140}},
+    {"id": "mid_credit", "request": {"budget_rub": 8000000, "monthly_budget_rub": 150000, "area_ha": 120, "goals": ["пахота", "посев"], "region": "Краснодарский край", "city": "Краснодар", "finance": "credit"}, "expect": {"feasible": true, "top_power_min": 120}},
+    {"id": "existing_implements", "request": {"budget_rub": 12000000, "area_ha": 200, "goals": ["пахота", "перевозки"], "region": "Краснодарский край", "city": "Краснодар", "owned_implements": ["плуг"]}, "expect": {"feasible": true, "top_power_min": 150, "top_meets_need": true}},
+    {"id": "short_season", "request": {"budget_rub": 20000000, "area_ha": 600, "goals": ["пахота"], "region": "Краснодарский край", "city": "Краснодар", "season_days": 15}, "expect": {"feasible": true, "caveat_contains": "окно сезона"}},
+    {"id": "premium_bad_region", "request": {"budget_rub": 25000000, "area_ha": 300, "goals": ["пахота"], "region": "Свердловская область", "city": "Екатеринбург"}, "expect": {"feasible": true, "top_not_brand": ["Fendt", "Valtra", "Deutz-Fahr"], "top_meets_need": true}},
+    {"id": "tight_budget_used", "request": {"budget_rub": 5000000, "area_ha": 300, "goals": ["пахота"], "region": "Краснодарский край", "city": "Краснодар"}, "expect": {"feasible": true, "top_power_min": 120, "top_power_max": 190}},
+    {"id": "multi_goal_loader", "request": {"budget_rub": 6000000, "area_ha": 80, "goals": ["пахота", "погрузчик", "перевозки"], "region": "Московская область", "city": "Коломна"}, "expect": {"feasible": true, "top_power_min": 100, "top_meets_need": true}},
+    {"id": "no_money_at_all", "request": {"budget_rub": 200000, "area_ha": 10, "goals": ["посев"], "region": "Московская область", "city": "Москва"}, "expect": {"feasible": false}},
+    {"id": "fuel_cost_big_plow", "request": {"budget_rub": 40000000, "area_ha": 1000, "goals": ["пахота"], "region": "Краснодарский край", "city": "Краснодар"}, "expect": {"feasible": true, "top_power_min": 250, "top_meets_need": true}},
+    {"id": "combine_grain", "request": {"machine_type": "combine", "budget_rub": 25000000, "area_ha": 600, "goals": ["уборка"], "region": "Краснодарский край", "city": "Краснодар"}, "expect": {"feasible": true, "top_brand": "Rostselmash"}},
+    {"id": "combine_premium", "request": {"machine_type": "combine", "budget_rub": 60000000, "area_ha": 1500, "goals": ["уборка", "кукуруза"], "region": "Краснодарский край", "city": "Краснодар"}, "expect": {"feasible": true, "top_power_min": 480, "top_meets_need": true}},
+    {"id": "mower_small", "request": {"machine_type": "mower", "budget_rub": 300000, "area_ha": 1, "goals": ["стрижка"], "region": "Московская область", "city": "Дмитров"}, "expect": {"feasible": true, "top_power_max": 22}},
+    {"id": "snow_driveway", "request": {"machine_type": "snowblower", "budget_rub": 100000, "area_ha": 0.3, "goals": ["уборка_снега"], "region": "Свердловская область", "city": "Екатеринбург"}, "expect": {"feasible": true, "top_power_max": 12}},
+    {"id": "dacha_homestead", "request": {"budget_rub": 1500000, "area_ha": 5, "goals": ["посев", "перевозки"], "region": "Московская область", "city": "Коломна"}, "expect": {"feasible": true, "top_power_max": 90}},
+    {"id": "grain_farm_500", "request": {"budget_rub": 12000000, "area_ha": 500, "goals": ["пахота", "посев", "уборка"], "region": "Краснодарский край", "city": "Краснодар"}, "expect": {"feasible": true, "top_power_min": 200}},
+    {"id": "livestock_feed", "request": {"budget_rub": 8000000, "area_ha": 150, "goals": ["кормозаготовка", "перевозки", "погрузчик"], "region": "Московская область", "city": "Дмитров"}, "expect": {"feasible": true, "top_power_min": 120, "top_meets_need": true}},
+    {"id": "vineyard_small", "request": {"budget_rub": 4000000, "area_ha": 15, "goals": ["посев", "перевозки"], "region": "Краснодарский край", "city": "Сочи"}, "expect": {"feasible": true, "top_power_max": 110}},
+    {"id": "used_tight_north", "request": {"budget_rub": 2500000, "area_ha": 80, "goals": ["посев", "перевозки"], "region": "Свердловская область", "city": "Нижний Тагил"}, "expect": {"feasible": true, "top_power_max": 140}},
+    {"id": "no_dealer_penalty", "request": {"budget_rub": 15000000, "area_ha": 200, "goals": ["пахота"], "region": "Свердловская область", "city": "Каменск"}, "expect": {"feasible": true, "top_not_brand": ["Deutz-Fahr", "Valtra", "Fendt"], "top_meets_need": true}},
+    {"id": "season_window_tight", "request": {"budget_rub": 18000000, "area_ha": 400, "goals": ["пахота"], "region": "Краснодарский край", "city": "Краснодар", "season_days": 12}, "expect": {"feasible": true, "caveat_contains": "окно сезона"}},
+    {"id": "existing_plow_only", "request": {"budget_rub": 9000000, "area_ha": 150, "goals": ["пахота"], "region": "Краснодарский край", "city": "Краснодар", "owned_implements": ["плуг"]}, "expect": {"feasible": true, "top_power_min": 140, "top_meets_need": true}},
+    {"id": "combine_medium", "request": {"machine_type": "combine", "budget_rub": 30000000, "area_ha": 900, "goals": ["уборка"], "region": "Краснодарский край", "city": "Краснодар"}, "expect": {"feasible": true, "top_brand": "Rostselmash", "caveat_contains": "ниже нужной", "top_meets_need": false}},
+    {"id": "combine_adequate", "request": {"machine_type": "combine", "budget_rub": 50000000, "area_ha": 900, "goals": ["уборка"], "region": "Краснодарский край", "city": "Краснодар"}, "expect": {"feasible": true, "top_power_min": 500, "top_meets_need": true}},
+    {"id": "combine_tight", "request": {"machine_type": "combine", "budget_rub": 15000000, "area_ha": 400, "goals": ["уборка"], "region": "Краснодарский край", "city": "Краснодар"}, "expect": {"feasible": true, "top_brand": "Rostselmash"}},
+    {"id": "dacha_lawn", "request": {"machine_type": "mower", "budget_rub": 150000, "area_ha": 0.5, "goals": ["стрижка"], "region": "Московская область", "city": "Подольск"}, "expect": {"feasible": true}},
+    {"id": "snow_company", "request": {"machine_type": "snowblower", "budget_rub": 250000, "area_ha": 1, "goals": ["расчистка_дорог"], "region": "Свердловская область", "city": "Екатеринбург"}, "expect": {"feasible": true, "top_power_max": 14}}
+  ]
+}

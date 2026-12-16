@@ -1,0 +1,60 @@
+[
+  {
+    "name": "wikipedia-specs",
+    "domain": "catalog",
+    "enabled": true,
+    "kind": "wikipedia",
+    "urls": [
+      "https://en.wikipedia.org/wiki/John_Deere",
+      "https://en.wikipedia.org/wiki/Fendt"
+    ]
+  },
+  {
+    "name": "catalog-site",
+    "domain": "catalog",
+    "enabled": false,
+    "kind": "html_table",
+    "url": "",
+    "header_contains": "model",
+    "map": {"model": "Model", "brand": "Brand", "power_hp": "Power", "price": "Price"}
+  },
+  {
+    "name": "prices-marketplace",
+    "domain": "prices",
+    "enabled": false,
+    "kind": "json",
+    "url": "",
+    "json_path": ["items"],
+    "map": {"model": "title", "price": "price", "currency": "currency",
+            "condition": "state", "region": "region", "city": "city"}
+  },
+  {
+    "name": "parts-warehouse",
+    "domain": "parts",
+    "enabled": false,
+    "kind": "json",
+    "url": "",
+    "json_path": ["parts"],
+    "map": {"part": "name", "brand": "brand", "availability": "in_stock",
+            "lead_days": "lead_days", "price": "price"}
+  },
+  {
+    "name": "reviews-aggregator",
+    "domain": "reviews",
+    "enabled": false,
+    "kind": "html_table",
+    "url": "",
+    "header_contains": "model",
+    "map": {"model": "Model", "rating": "Rating", "mentions": "Reviews"}
+  },
+  {
+    "name": "service-network",
+    "domain": "service",
+    "enabled": false,
+    "kind": "json",
+    "url": "",
+    "json_path": ["dealers"],
+    "map": {"brand": "brand", "region": "region", "city": "city",
+            "dealers": "count", "nearest_km": "nearest_km"}
+  }
+]
